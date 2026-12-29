@@ -165,3 +165,11 @@ li {
     display: block;
   }
 }
+
+@media screen and (max-width: 900px) {
+    
+    header {
+        display: none;
+    }
+  
+}
