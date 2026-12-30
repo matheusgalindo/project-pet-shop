@@ -195,6 +195,7 @@ li {
 
   .container-right {
     position: absolute;
+    margin-top: 15px;
   }
 
   .container-right > h1 {
