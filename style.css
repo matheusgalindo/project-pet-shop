@@ -131,7 +131,7 @@ li {
     width: 100vw;
     height: 50vh;
     display: block;
-    margin: 80px auto;
+    margin: 120px auto 0 auto;
   }
 
   .container-left > .logo {
@@ -167,9 +167,42 @@ li {
 }
 
 @media screen and (max-width: 900px) {
-    
-    header {
-        display: none;
-    }
-  
+  header {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .container-left > .logo {
+    margin: 120px auto 0 auto;
+  }
+
+  .container-right > p {
+    display: none;
+  }
+
+  .container-right > .button-main {
+    margin-top: 35px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .container-left > .logo {
+    width: 90%;
+    position: absolute;
+    left: 25px;
+  }
+
+  .container-right {
+    position: absolute;
+  }
+
+  .container-right > h1 {
+    font-size: 65px;
+  }
+
+  .container-right > h2 {
+    font-size: 35px;
+    line-height: 10px;
+  }
 }
